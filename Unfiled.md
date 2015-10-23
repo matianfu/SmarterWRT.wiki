@@ -65,5 +65,10 @@ Pin:
 
 Don't know how to proceed.
 
-```
+> p2p_connect fe:19:10:34:ef:f4 95146799
+OK
+<3>P2P-FIND-STOPPED 
+<3>P2P-GO-NEG-SUCCESS role=GO freq=2412 ht40=0 peer_dev=fe:19:10:34:ef:f4 peer_iface=fe:19:10:34:6f:f4 wps_method=Keypad
+<3>P2P-GROUP-FORMATION-SUCCESS
 
+```
