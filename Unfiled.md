@@ -48,7 +48,7 @@ If config_methods is set to virtual_push_button
 p2p_connect fe:19:10:34:ef:f4 pbc
 ```
 
-If config_methods is set to physical_display
+If config_methods is set to physical_display or virtual_display
 
 ```
 <3>P2P-PROV-DISC-ENTER-PIN fe:19:10:34:ef:f4 p2p_dev_addr=fe:19:10:34:ef:f4 pri_dev_type=10-0050F204-5 name='Galaxy Tab S' config_methods=0x188 dev_capab=0x25 group_capab=0x0
