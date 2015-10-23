@@ -27,3 +27,16 @@ That should be p2p_connect <addr> #pin display
 http://lists.shmoo.com/pipermail/hostap/2012-October/026790.html
 
 http://processors.wiki.ti.com/index.php/Connect_to_Secure_AP_using_WPA_Supplicant
+
+If config_methods is not set or set to keypad:
+
+```
+<3>P2P-PROV-DISC-SHOW-PIN fe:19:10:34:ef:f4 26993218 p2p_dev_addr=fe:19:10:34:ef:f4 pri_dev_type=10-0050F204-5 name='Galaxy Tab S' config_methods=0x188 dev_capab=0x25 group_capab=0x0
+...
+<3>P2P-GO-NEG-REQUEST fe:19:10:34:ef:f4 dev_passwd_id=1
+...
+p2p_connect fe:19:10:34:ef:f4 26993218 display
+```
+
+
+
