@@ -48,5 +48,22 @@ If config_methods is set to virtual_push_button
 p2p_connect fe:19:10:34:ef:f4 pbc
 ```
 
+If config_methods is set to physical_display
 
+```
+<3>P2P-PROV-DISC-ENTER-PIN fe:19:10:34:ef:f4 p2p_dev_addr=fe:19:10:34:ef:f4 pri_dev_type=10-0050F204-5 name='Galaxy Tab S' config_methods=0x188 dev_capab=0x25 group_capab=0x0
+<3>P2P-GO-NEG-REQUEST fe:19:10:34:ef:f4 dev_passwd_id=5
+...
+
+# Here There will be a dialog on Android, saying 
+
+Invitation Sent 
+To: 
+AcerUbuntuPC
+Pin:
+79869690
+
+Don't know how to proceed.
+
+```
 
