@@ -38,5 +38,15 @@ If config_methods is not set or set to keypad:
 p2p_connect fe:19:10:34:ef:f4 26993218 display
 ```
 
+If config_methods is set to virtual_push_button
+
+```
+<3>P2P-PROV-DISC-PBC-REQ fe:19:10:34:ef:f4 p2p_dev_addr=fe:19:10:34:ef:f4 pri_dev_type=10-0050F204-5 name='Galaxy Tab S' config_methods=0x188 dev_capab=0x25 group_capab=0x0
+...
+<3>P2P-GO-NEG-REQUEST fe:19:10:34:ef:f4 dev_passwd_id=4
+...
+p2p_connect fe:19:10:34:ef:f4 pbc
+```
+
 
 
